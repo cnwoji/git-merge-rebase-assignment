@@ -1,1 +1,2 @@
 Rebase branch change 1
+Rebase change 2
